@@ -1,0 +1,10 @@
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Runtime data (shared tasks persisted on the server)
+data/spidr_tasks_v1.json
