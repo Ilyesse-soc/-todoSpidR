@@ -1,10 +1,7 @@
-# Node
-node_modules/
+# Runtime data (shared tasks) — keep out of git
+/data/spidr_tasks_v1.json
 
-# OS / editor
+# Common noise
+*.log
 .DS_Store
 Thumbs.db
-.vscode/
-
-# Runtime data (shared tasks persisted on the server)
-data/spidr_tasks_v1.json
