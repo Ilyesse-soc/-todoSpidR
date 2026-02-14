@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: todoSpidR
+    env: node
+    plan: free
+    buildCommand: ""
+    startCommand: "node server.js"
+    disk:
+      name: spidr-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: SPIDR_DATA_DIR
+        value: /var/data

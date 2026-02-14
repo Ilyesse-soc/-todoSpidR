@@ -1,0 +1,13 @@
+{
+  "name": "todoSpidR",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpidR — Tâches Team (HTML + Node API partagé)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
