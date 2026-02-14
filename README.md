@@ -32,16 +32,12 @@ node server.js
 
 Render fournit automatiquement la variable d'env `PORT`.
 
-### 2) Activer la persistance (important)
+### 2) Persistance des tâches (important)
 
-Sinon, les tâches risquent de se réinitialiser lors d'un redeploy.
-
-- Dans Render → service → **Disks** → Add Disk
-- Mount path (exemple): `/var/data`
-- Taille: 1GB (ou plus)
-
-Puis dans **Environment Variables** ajoute:
-- `SPIDR_DATA_DIR` = `/var/data`
+- En **plan gratuit Render**, les disques ne sont pas supportés → les tâches sont partagées tant que le service tourne, mais peuvent se réinitialiser après redéploiement / restart.
+- Pour une vraie persistance, il faut un plan Render qui supporte les **Disks**, puis:
+	- Add Disk, mount `/var/data`
+	- Variable d'env: `SPIDR_DATA_DIR=/var/data`
 
 ### 3) Ouvrir le site
 

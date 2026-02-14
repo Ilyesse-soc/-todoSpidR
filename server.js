@@ -8,7 +8,7 @@ const PORT = process.env.PORT ? Number(process.env.PORT) : 8787;
 const ROOT_DIR = __dirname;
 const DATA_DIR = process.env.SPIDR_DATA_DIR
   ? path.resolve(process.env.SPIDR_DATA_DIR)
-  : path.join(ROOT_DIR, 'data');
+  : (process.env.RENDER ? path.join('/tmp', 'spidr-data') : path.join(ROOT_DIR, 'data'));
 const DATA_FILE = path.join(DATA_DIR, 'spidr_tasks_v1.json');
 
 const ALLOWED_CATS = new Set([
